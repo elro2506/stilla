@@ -23,7 +23,8 @@ h1,
 h2,
 h3 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-weight: normal; /*I stället för fetare stil*/
+    font-weight: normal;
+    /*I stället för fetare stil*/
 }
 
 /*Logo och huvudmeny bredvid varandra*/
@@ -135,7 +136,8 @@ header {
     height: 350px;
     object-fit: cover;
     border-radius: 20px;
-    filter: drop-shadow(5px 10px 6px #b8b8b8); /*Skugga på bilderna, blev lite snyggare så*/
+    filter: drop-shadow(5px 10px 6px #b8b8b8);
+    /*Skugga på bilderna, blev lite snyggare så*/
 }
 
 
@@ -242,11 +244,141 @@ footer a:hover {
 }
 
 
+/*Om oss-sidorna*/
+/* Företagspresentation */
+.about {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.about h1 {
+    font-size: 48px;
+    text-align: center;
+}
+
+/* Två lika breda kolumner med vertikalt centrerat innehåll */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+}
+
+.about-text p {
+    line-height: 1.8;
+}
+
+/* Personal */
+.staff {
+    background-color: var(--sand);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.staff h2 {
+    font-size: 36px;
+}
+
+.staff-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.staff-member img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.staff-member h3 {
+    font-size: 26px;
+}
+
+.staff-member p {
+    line-height: 1.6;
+}
+
+/*Nyheter*/
+/* Nyhetssida med centrerat innehåll och begränsad bredd */
+.news-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.news-page h1 {
+    font-size: 48px;
+    text-align: center;
+}
+
+.news-page>p {
+    text-align: center;
+}
+
+/* Utformning av nyhetsartiklar */
+.news-article {
+    margin-top: 50px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--taupe);
+}
+
+.news-article img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.news-article h2 {
+    font-size: 32px;
+}
+
+.news-article time {
+    font-size: 13px;
+}
+
+.news-article p {
+    line-height: 1.8;
+}
+
+/*Produkter*/
+.products h1 {
+    font-size: 48px;
+}
+
+.product h2 {
+    font-size: 24px;
+}
+
+/*För att framhäva priset */
+.price {
+    font-weight: bold;
+    color: var(--olive);
+}
+
 @media (max-width: 768px) {
     .product-grid {
         grid-template-columns: 1fr;
     }
-/*Minskar hero-bildens höjd*/
+
+    /*Minskar hero-bildens höjd*/
     .hero img {
         height: 300px;
     }
@@ -264,5 +396,25 @@ footer a:hover {
     .footer-grid {
         grid-template-columns: 1fr;
         text-align: center;
+    }
+
+    /*Om oss-sidorna*/
+    /* Placerar innehållet i en kolumn på mindre skärmar */
+    .about-grid,
+    .staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid img {
+        height: 300px;
+    }
+
+    /*Nyhetssidan*/
+    .news-article img {
+        height: 250px;
+    }
+
+    .news-page h1 {
+        font-size: 36px;
     }
 }
