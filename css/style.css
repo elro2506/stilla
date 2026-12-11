@@ -36,23 +36,11 @@ header {
     padding: 25px 5%;
 }
 
-/* Logotyp */
-.logo {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    letter-spacing: 8px;
-    text-decoration: none;
-    color: var(--dark);
-    text-align: center;
-}
-
-/*Så att logotyptexten hamnar under logon*/
-.logo span {
+/*Logotyp*/
+.logo img {
+    width: 180px;
+    height: auto;
     display: block;
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
 }
 
 /*Horisontell meny*/
@@ -145,7 +133,7 @@ header {
     font-size: 24px;
 }
 
-/* Nyheter */
+/*Nyheter*/
 .news {
     background-color: var(--sand);
     padding: 60px 20px;
@@ -196,7 +184,7 @@ header {
     text-decoration: underline;
 }
 
-/* Sidfot */
+/*Sidfot*/
 footer {
     background-color: var(--dark);
     color: var(--cream);
@@ -244,8 +232,7 @@ footer a:hover {
 }
 
 
-/*Om oss-sidorna*/
-/* Företagspresentation */
+/*Om oss-sidan*/
 .about {
     max-width: 1200px;
     margin: 0 auto;
@@ -257,7 +244,7 @@ footer a:hover {
     text-align: center;
 }
 
-/* Två lika breda kolumner med vertikalt centrerat innehåll */
+/*Två lika breda kolumner med vertikalt centrerat innehåll*/
 .about-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -280,7 +267,7 @@ footer a:hover {
     line-height: 1.8;
 }
 
-/* Personal */
+/*Personal*/
 .staff {
     background-color: var(--sand);
     padding: 60px 20px;
@@ -314,8 +301,7 @@ footer a:hover {
     line-height: 1.6;
 }
 
-/*Nyheter*/
-/* Nyhetssida med centrerat innehåll och begränsad bredd */
+/*Nyhetssida med centrerat innehåll och begränsad bredd*/
 .news-page {
     max-width: 900px;
     margin: 0 auto;
@@ -331,7 +317,7 @@ footer a:hover {
     text-align: center;
 }
 
-/* Utformning av nyhetsartiklar */
+/*Utformning av nyhetsartiklar*/
 .news-article {
     margin-top: 50px;
     padding-bottom: 40px;
@@ -373,7 +359,135 @@ footer a:hover {
     color: var(--olive);
 }
 
+/*Kontaktsidan*/
+.contact {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.contact h1 {
+    font-size: 48px;
+    text-align: center;
+}
+
+.contact>p {
+    text-align: center;
+}
+
+/*Två lika breda kolumner för kontaktinformation och formulär*/
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.contact-info h2 {
+    font-size: 32px;
+}
+
+.contact-info p {
+    line-height: 1.8;
+}
+
+/*Kontaktformulär*/
+.contact-form {
+    background-color: var(--sand);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--taupe);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/*Markerar det formulärfält som användaren befinner sig i*/
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--olive);
+}
+
+/*Tillåter att meddelandefältet förstoras på höjden*/
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/*AI-redovisning med begränsad bredd för bättre läsbarhet*/
+.ai {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.ai h1 {
+    font-size: 48px;
+    text-align: center;
+}
+
+.ai h2 {
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+.ai p {
+    line-height: 1.8;
+}
+
 @media (max-width: 768px) {
+
+    /*Centrerar logo och huvudmeny på mindre skärmar*/
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        border-bottom: 1px solid var(--sand);
+    }
+
+    .main-nav {
+        width: 100%;
+    }
+
+    /*Fördelar menyalternativen på två centrerade rader, annars hamnade "Kontakt" ensam på rad 2*/
+    .main-nav ul {
+        justify-content: center;
+        gap: 15px 20px;
+        margin: 0;
+    }
+
+    .main-nav li {
+        flex-basis: 27%;
+        text-align: center;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+    }
+
     .product-grid {
         grid-template-columns: 1fr;
     }
@@ -398,8 +512,7 @@ footer a:hover {
         text-align: center;
     }
 
-    /*Om oss-sidorna*/
-    /* Placerar innehållet i en kolumn på mindre skärmar */
+    /*Lägger innehållet i en kolumn på mindre skärmar */
     .about-grid,
     .staff-grid {
         grid-template-columns: 1fr;
@@ -416,5 +529,19 @@ footer a:hover {
 
     .news-page h1 {
         font-size: 36px;
+    }
+
+    /*Kontakt*/
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact h1 {
+        font-size: 36px;
+    }
+
+    .contact-form {
+        padding: 20px;
     }
 }
