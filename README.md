@@ -24,4 +24,5 @@ Webbplatsen har en genomgående grafisk profil med återanvändbar CSS-kod för 
 Webbplatsen är validerad med W3C utan anmärkningar.
 
 ### Webbplats
+https://github.com/elro2506/stilla.git
 https://elro2506.github.io/stilla/
